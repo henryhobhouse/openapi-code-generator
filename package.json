@@ -46,7 +46,7 @@
     "@commander-js/extra-typings": "^14.0.0",
     "@tsconfig/node24": "^24.0.4",
     "@tsconfig/strictest": "^2.0.8",
-    "@types/node": "^22.19.17",
+    "@types/node": "^25.0.0",
     "@vitest/coverage-v8": "4.1.7",
     "ajv": "^8.20.0",
     "ajv-draft-04": "^1.0.0",
